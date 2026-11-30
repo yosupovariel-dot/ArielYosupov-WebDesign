@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" direction="ltr" style="direction:ltr"><defs></defs><path d="M60 12l42 24-42 24-42-24z" fill="#C9D8F5"/>
+<path d="M18 36l42 24v48L18 84z" fill="#14213D"/>
+<path d="M60 60l42-24v48l-42 24z" fill="#1F5FD1"/>
+<g transform="matrix(1 .5714 0 1 18 36)"><text x="21" y="38" text-anchor="middle" font-family="Sora, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">D</text></g>
+<g transform="matrix(1 -.5714 0 1 60 60)"><text x="21" y="38" text-anchor="middle" font-family="Sora, Arial, sans-serif" font-size="30" font-weight="800" fill="#fff">A</text></g>
+<circle cx="60" cy="36" r="5" fill="#C9A25E"/></svg>
