@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="cgx" gradientUnits="userSpaceOnUse" x1="70" y1="100" x2="118" y2="10"><stop offset="0" stop-color="#A9792A"/><stop offset=".55" stop-color="#DDB35A"/><stop offset="1" stop-color="#F6E3A8"/></linearGradient></defs>
+<path fill-rule="evenodd" fill="#14213D" d="M6 24h20a36 36 0 0 1 0 72H6z M17 35h9a25 25 0 0 1 0 50h-9z"/>
+<path d="M68 96L90 28" stroke="#14213D" stroke-width="10" stroke-linecap="round"/>
+<path d="M90 28L112 96" stroke="url(#cgx)" stroke-width="10" stroke-linecap="round"/>
+<path d="M90 4l2.6 7.4L100 14l-7.4 2.6L90 24l-2.6-7.4L80 14l7.4-2.6z" fill="url(#cgx)"/></svg>

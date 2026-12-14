@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="cgy" gradientUnits="userSpaceOnUse" x1="70" y1="100" x2="118" y2="10"><stop offset="0" stop-color="#A9792A"/><stop offset=".55" stop-color="#DDB35A"/><stop offset="1" stop-color="#F6E3A8"/></linearGradient></defs>
+<circle cx="60" cy="60" r="55" fill="none" stroke="url(#cgy)" stroke-width="1.6"/>
+<path d="M36 88L60 36" stroke="#F4F1EA" stroke-width="11" stroke-linecap="round"/>
+<path d="M58 90L86 28" stroke="url(#cgy)" stroke-width="11" stroke-linecap="round"/>
+<circle cx="90" cy="20" r="4" fill="url(#cgy)"/></svg>
